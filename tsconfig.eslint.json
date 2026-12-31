@@ -1,0 +1,8 @@
+{
+  "extends": "./tsconfig.app.json", // 继承基础配置，但用 include 仅覆盖配置文件
+  "include": ["eslint.config.ts"],
+  "compilerOptions": {
+    "types": ["node"], // 确保 Node 类型在此配置中生效
+    "noEmit": true // 仅为类型检查，不产生编译输出
+  }
+}
